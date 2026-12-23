@@ -1,0 +1,26 @@
+{
+  "name": "Boeing 797-777BWELR (Bird Wings Extra Long Range)",
+  "id": "b797_777bwelr",
+  "mass": 240000,
+  "maxRPM": 10000,
+  "minRPM": 2200,
+  "model": "PASTE_YOUR_RAW_GLB_URL_HERE",
+  "shadowBox": [42, 42, 12],
+  "Vspeeds": { "V1": 135, "VR": 142, "V2": 152, "VNE": 360, "VS0": 105, "VS1": 122 },
+  "cameras": {
+    "cockpit": { "name": "Flight Deck", "position": [0, 29.0, 2.2], "orientation": [0, 0, 0], "FOV": 0.95 },
+    "wingSeatRight": { "name": "Starboard Wing Seat (Row 18W)", "position": [11.5, 1.5, 2.2], "orientation": [25, -8, 0], "FOV": 1.05 }
+  },
+  "parts": [
+    { "name": "fuselage", "area": 180, "dragFactor": 0.018, "liftFactor": 0.65, "points": { "forceSource": [0, 0, 0] }, "collisionPoints": [[0, 32, 0], [0, -35, 1.0], [0, 0, -3.2]] },
+    { "name": "wingLeft", "area": 420, "dragFactor": 0.014, "liftFactor": 2.8, "points": { "forceSource": [-15, -2, 0.8] }, "collisionPoints": [[-36, -12, 2.4]] },
+    { "name": "wingRight", "area": 420, "dragFactor": 0.014, "liftFactor": 2.8, "points": { "forceSource": [15, -2, 0.8] }, "collisionPoints": [[36, -12, 2.4]] },
+    { "name": "elevator", "area": 52, "dragFactor": 0.02, "liftFactor": 1.5, "points": { "forceSource": [0, -27, 1.1] }, "motion": { "axis": [1, 0, 0], "value": "pitch", "ratio": -20 } },
+    { "name": "rudder", "area": 40, "dragFactor": 0.02, "liftFactor": 1.4, "points": { "forceSource": [0, -26, 5.8] }, "motion": { "axis": [0, 0, 1], "value": "yaw", "ratio": -24 } },
+    { "name": "engineLeft", "thrust": 510000, "points": { "forceSource": [-10.5, 5.8, -1.8] } },
+    { "name": "engineRight", "thrust": 510000, "points": { "forceSource": [10.5, 5.8, -1.8] } },
+    { "name": "noseGear", "contactProperties": "wheel", "collisionPoints": [[0, 26, -4.4]] },
+    { "name": "leftMainGear", "contactProperties": "wheel", "collisionPoints": [[-6.5, -2, -4.4]] },
+    { "name": "rightMainGear", "contactProperties": "wheel", "collisionPoints": [[6.5, -2, -4.4]] }
+  ]
+}
